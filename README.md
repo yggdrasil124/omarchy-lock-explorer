@@ -1,3 +1,6 @@
+<!-- local-mirror -->
+> **Personal mirror/fork** of [https://github.com/SirJul1337/omarchy-lock-explorer](https://github.com/SirJul1337/omarchy-lock-explorer). See [LOCAL-MIRROR.md](LOCAL-MIRROR.md) for local changes.
+
 # Lock Screen Explorer
 
 A few lock screen designs for Omarchy 4 and a picker to preview and switch between them.
